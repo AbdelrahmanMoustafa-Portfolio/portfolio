@@ -4,7 +4,7 @@
     "ar": "عبدالرحمن مصطفي"
   },
   "niche": {
-    "en": "Talking Head/ real estate editorr",
+    "en": "Talking Head/ real estate editor",
     "ar": "مونتير فيديوهات الحديث المباشر"
   },
   "theme": {
@@ -69,7 +69,7 @@
       "cta"
     ],
     "visible": {
-      "hero": false,
+      "hero": true,
       "stats": true,
       "work": true,
       "packages": false,
