@@ -8,7 +8,7 @@
     "ar": "مونتير فيديوهات الحديث المباشر"
   },
   "theme": {
-    "preset": "warm-sand",
+    "preset": "ocean-blue",
     "accent": ""
   },
   "social": [
@@ -40,136 +40,8 @@
     },
     "showreelYoutubeId": ""
   },
-  "stats": [
-    {
-      "value": "120+",
-      "label": {
-        "en": "Projects delivered",
-        "ar": "مشروع منفذ"
-      }
-    },
-    {
-      "value": "40M+",
-      "label": {
-        "en": "Views generated",
-        "ar": "مشاهدة تم توليدها"
-      }
-    },
-    {
-      "value": "4.9",
-      "label": {
-        "en": "Client rating",
-        "ar": "تقييم العملاء"
-      }
-    },
-    {
-      "value": "48h",
-      "label": {
-        "en": "Avg. first cut",
-        "ar": "متوسط أول نسخة"
-      }
-    }
-  ],
-  "packages": [
-    {
-      "name": {
-        "en": "Starter",
-        "ar": "البداية"
-      },
-      "price": "$300",
-      "period": {
-        "en": "/ month",
-        "ar": "/ شهرياً"
-      },
-      "priceLabel": {
-        "en": "",
-        "ar": ""
-      },
-      "highlighted": true,
-      "badge": {
-        "en": "",
-        "ar": ""
-      },
-      "features": [
-        {
-          "en": "2 long-form videos",
-          "ar": "فيديوهين طويلين"
-        },
-        {
-          "en": "Color and sound cleanup",
-          "ar": "تصحيح ألوان وصوت"
-        },
-        {
-          "en": "2 revision rounds",
-          "ar": "جولتين تعديل"
-        }
-      ]
-    },
-    {
-      "name": {
-        "en": "Growth",
-        "ar": "النمو"
-      },
-      "price": "$520",
-      "period": {
-        "en": "/ month",
-        "ar": "/ شهرياً"
-      },
-      "priceLabel": {
-        "en": "",
-        "ar": ""
-      },
-      "highlighted": true,
-      "badge": {
-        "en": "Most popular",
-        "ar": "الأكثر طلباً"
-      },
-      "features": [
-        {
-          "en": "4 long-form + 8 shorts",
-          "ar": "4 طويلة + 8 شورتس"
-        },
-        {
-          "en": "Hook and retention optimization",
-          "ar": "تحسين الهوك والاحتفاظ"
-        },
-        {
-          "en": "Monthly performance report",
-          "ar": "تقرير أداء شهري"
-        }
-      ]
-    },
-    {
-      "name": {
-        "en": "Custom",
-        "ar": "مخصص"
-      },
-      "price": null,
-      "period": {
-        "en": "",
-        "ar": ""
-      },
-      "priceLabel": {
-        "en": "Quote",
-        "ar": "عرض سعر"
-      },
-      "highlighted": false,
-      "badge": {
-        "en": "",
-        "ar": ""
-      },
-      "features": [
-        {
-          "en": "Ads and brand films",
-          "ar": "إعلانات وأفلام براند"
-        },
-        {
-          "en": "Dedicated editor",
-          "ar": "مونتير مخصص"
-        }
-      ]
-    }
-  ],
+  "stats": [],
+  "packages": [],
   "faq": [
     {
       "q": {
@@ -180,32 +52,12 @@
         "en": "Shorts in 24–48 hours, long-form usually within a week depending on length.",
         "ar": "الشورتس خلال 24 إلى 48 ساعة، والطويل غالباً خلال أسبوع حسب المدة."
       }
-    },
-    {
-      "q": {
-        "en": "How many revisions do I get?",
-        "ar": "كام مرة تعديل؟"
-      },
-      "a": {
-        "en": "Each package includes revision rounds. Extra rounds are available on request.",
-        "ar": "كل باقة فيها جولات تعديل، وتقدر تطلب جولات إضافية."
-      }
-    },
-    {
-      "q": {
-        "en": "Is this website editable?",
-        "ar": "أقدر اعدل علي اي حاجة؟"
-      },
-      "a": {
-        "en": "Yes of course, don't you see",
-        "ar": "أه طبعا حتي بص كده"
-      }
     }
   ],
   "contact": {
     "whatsapp": "201030453544",
     "bookingUrl": "https://x.com/abdelrahmacn4?s=11",
-    "email": "youssefsherifw@gmail.com"
+    "email": "Abdelrahmanmoustafa677@gmail.com"
   },
   "sections": {
     "order": [
@@ -218,7 +70,7 @@
     ],
     "visible": {
       "hero": true,
-      "stats": false,
+      "stats": true,
       "work": true,
       "packages": true,
       "faq": true,
