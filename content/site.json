@@ -40,7 +40,15 @@
     },
     "showreelYoutubeId": ""
   },
-  "stats": [],
+  "stats": [
+    {
+      "value": "Hi",
+      "label": {
+        "en": "Hi",
+        "ar": "هاي"
+      }
+    }
+  ],
   "packages": [],
   "faq": [
     {
@@ -69,7 +77,7 @@
       "cta"
     ],
     "visible": {
-      "hero": true,
+      "hero": false,
       "stats": true,
       "work": true,
       "packages": false,
