@@ -69,12 +69,12 @@
       "cta"
     ],
     "visible": {
-      "hero": true,
+      "hero": false,
       "stats": true,
       "work": true,
-      "packages": true,
+      "packages": false,
       "faq": true,
-      "cta": true
+      "cta": false
     }
   }
 }
